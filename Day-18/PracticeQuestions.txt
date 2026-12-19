@@ -1,0 +1,160 @@
+
+DAY 18 - PERMUTATION AND COMBINATION
+15 PRACTICE QUESTIONS WITH SOLUTIONS
+
+----------------------------------------
+Q1. In how many ways can 5 people stand
+in a line?
+
+Solution:
+5! = 5 × 4 × 3 × 2 × 1
+   = 120
+
+Answer: 120
+
+
+Q2. Select 2 students from 6 students.
+
+Solution:
+6C2 = 6! / (2! × 4!)
+    = 15
+
+Answer: 15
+
+
+Q3. How many 3-digit numbers can be formed
+using 1, 2, 3, 4 without repetition?
+
+Solution:
+4P3 = 4 × 3 × 2
+    = 24
+
+Answer: 24
+
+
+Q4. Choose 3 players from 5 players.
+
+Solution:
+5C3 = 5! / (3! × 2!)
+    = 10
+
+Answer: 10
+
+
+Q5. How many ways can 3 different books
+be arranged?
+
+Solution:
+3! = 3 × 2 × 1
+   = 6
+
+Answer: 6
+
+
+Q6. Find 6P2.
+
+Solution:
+6P2 = 6 × 5
+    = 30
+
+Answer: 30
+
+
+Q7. Find 7C2.
+
+Solution:
+7C2 = (7 × 6) / 2
+    = 21
+
+Answer: 21
+
+
+Q8. Select 2 people from 8 people.
+
+Solution:
+8C2 = (8 × 7) / 2
+    = 28
+
+Answer: 28
+
+
+Q9. How many 2-digit numbers can be formed
+using 1, 2, 3, 4, 5 without repetition?
+
+Solution:
+5P2 = 5 × 4
+    = 20
+
+Answer: 20
+
+
+Q10. Arrange 4 different books on a shelf.
+
+Solution:
+4! = 4 × 3 × 2 × 1
+   = 24
+
+Answer: 24
+
+
+Q11. In how many ways can 3 students be
+selected from 7 students?
+
+Solution:
+7C3 = 7! / (3! × 4!)
+    = (7 × 6 × 5) / 6
+    = 35
+
+Answer: 35
+
+
+Q12. How many 4-letter arrangements can
+be formed using 5 different letters without
+repetition?
+
+Solution:
+5P4 = 5 × 4 × 3 × 2
+    = 120
+
+Answer: 120
+
+
+Q13. In how many ways can a captain and
+vice-captain be selected from 6 players?
+
+Solution:
+Order matters because positions are different.
+
+6P2 = 6 × 5
+    = 30
+
+Answer: 30
+
+
+Q14. From 10 students, select a committee
+of 4 students.
+
+Solution:
+10C4 = 10! / (4! × 6!)
+     = 210
+
+Answer: 210
+
+
+Q15. How many ways can 3 prizes be
+distributed among 5 students if no student
+gets more than one prize and prizes are
+different?
+
+Solution:
+Order matters because prizes are different.
+
+5P3 = 5 × 4 × 3
+    = 60
+
+Answer: 60
+
+
+----------------------------------------
+END OF DAY 18
+----------------------------------------
